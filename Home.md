@@ -18,4 +18,4 @@ But anyways-
 
 5. Have fun
 
-6. 
+6. Oh, also I highly recommend creating some layer files for your art before you get too far in. If you want a stylized "old page" layer system, I left mine in the layer folder. Just plop a pencil sketch in the multiply layer and you're done. Regardless, make that decision early.
